@@ -1,4 +1,4 @@
-//Coded By Amar Sinha, SER, ITM University
+
 
 public class Arithmetic {
 
