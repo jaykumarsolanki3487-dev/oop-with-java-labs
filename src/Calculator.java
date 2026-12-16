@@ -6,7 +6,7 @@ import java.awt.event.*;    // Button click events ke liye
 class Calculator extends Frame implements ActionListener {
 
     TextField t;             // Number aur result dikhane ke liye
-    double a, b;              // Do numbers store karne ke liye
+    double  a, b;              // Do numbers store karne ke liye
     char op;                  // Operator (+, -, *, /) store karta hai
 
     Calculator() {            // Calculator ka constructor
